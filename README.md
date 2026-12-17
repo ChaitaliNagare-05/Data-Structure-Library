@@ -1,10 +1,10 @@
-- Data-Structure-Library
+# Data-Structure-Library
 
-A collection of Data Structures and Algorithms implementations and practice programs written in C and C++
+A collection of Data Structures and Algorithms implementations and practice programs written in *C* and *C++*.
 
-- Folder Structure
+## 📂 Folder Structure
 
-
+text
 Data-Structure-Library/
 ├── LinkedList/
 │   ├── SinglyLinearLinkedList.c
@@ -26,3 +26,31 @@ Data-Structure-Library/
 │   └── BSTDeletion.cpp
 └── GenericLibrary/
     └── DataStructures.hpp
+
+
+## 🚀 Current Implementations
+
+| Data Structure | File | Language | Description |
+| :--- | :--- | :--- | :--- |
+| *Linked List* | SinglyLinearLinkedList.c | C | Insert, delete, display, and count nodes |
+| *Linked List* | DoublyLinearLinkedList.c | C | Doubly linear linked list implementation |
+
+(More C and C++ implementations for Stack, Queue, Tree, and Generic Library will be added soon.)
+
+## ⚙️ How to Compile and Run
+
+*For C Programs:*
+bash
+gcc LinkedList/SinglyLinearLinkedList.c -o SinglyList
+./SinglyList
+
+
+*For C++ Programs:*
+bash
+g++ LinkedList/SinglyLinearLinkedList.cpp -o SinglyList
+./SinglyList
+
+
+## 👩‍💻 Author
+
+- *Chaitali Nagare* — [@ChaitaliNagare-05](https://github.com/ChaitaliNagare-05)
